@@ -2,7 +2,7 @@
   "name": "crm-marketing-resources-api",
   "display_name": "CRM Marketing Resources API",
   "description": "HTTP presentation for governed marketing resources",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "category": "presentation",
   "provider": "Liberu\\CRM\\MarketingResourcesApi\\Providers\\MarketingResourcesApiServiceProvider",
   "requires": {
